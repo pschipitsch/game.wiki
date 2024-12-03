@@ -43,7 +43,7 @@ _With a crack like splitting timber, the stone fist detaches and swiftly soars t
 +2 to hit; d6+d3 damage; DC10 FORT or increase Exhaustion
 
 ### Temblor (1/day)*
-The creature strikes the ground forcing a wave of kinetic energy to radiate outwards.
+_The creature strikes the ground forcing a wave of kinetic energy to radiate outwards._
 
 Save per table or become prone. Spend 1 Action to end the prone condition.
 
